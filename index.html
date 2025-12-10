@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image to WebP Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Image to WebP Converter</h1>
+      <p class="subtitle">
+        Upload PNG, JPG, JPEG, GIF, WEBP or SVG files. Unsupported formats like AI, EPS, and PS will be skipped.
+      </p>
+    </header>
+
+    <main>
+      <label class="file-label" for="fileInput">
+        <span>Select images</span>
+        <span class="file-hint">PNG · JPG · JPEG · GIF · WEBP · SVG</span>
+      </label>
+      <input
+        id="fileInput"
+        type="file"
+        accept=".png,.jpg,.jpeg,.webp,.gif,.svg,.ai,.eps,.ps,.PS,.AI,.EPS"
+        multiple
+      />
+
+      <button id="convertBtn">Convert &amp; Download ZIP</button>
+
+      <div id="status" class="status"></div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
